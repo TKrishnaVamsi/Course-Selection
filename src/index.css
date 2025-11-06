@@ -1,13 +1,122 @@
+/* ====== GLOBAL STYLES ====== */
 body {
+  font-family: 'Segoe UI', sans-serif;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f6f9;
+  color: #333;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.app-container {
+  min-height: 100vh;
+}
+
+/* ====== HEADER ====== */
+.header {
+  background-color: #0b79d0;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* ====== BUTTONS ====== */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background-color: #0b79d0;
+  color: white;
+  padding: 8px 14px;
+}
+
+.btn-secondary {
+  background-color: #444;
+  color: white;
+  padding: 8px 14px;
+}
+
+.btn-danger {
+  background-color: #d9534f;
+  color: white;
+  padding: 6px 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+.disabled {
+  background-color: #8bc34a;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* ====== CONTAINERS ====== */
+.container {
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.toggle-area {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+/* ====== LISTS ====== */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.registered {
+  background-color: #d1fae5;
+}
+
+/* ====== TIMETABLE ====== */
+.timetable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.timetable th, .timetable td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 10px;
+}
+
+.time {
+  font-weight: bold;
+  background-color: #f0f0f0;
+}
+
+.course-box {
+  background-color: #dff0d8;
+  border-radius: 6px;
+  padding: 6px;
 }
